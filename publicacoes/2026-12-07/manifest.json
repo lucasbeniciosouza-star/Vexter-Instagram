@@ -28,9 +28,10 @@
       "acao": "auto",
       "lote": 2,
       "hora_alvo": "12:30",
-      "status": "agendado",
+      "status": "publicado",
       "motivo_retencao": null,
-      "publicado_em": null
+      "publicado_em": "2026-12-07 12:45",
+      "media_id": "17996571768186775"
     },
     {
       "tela": 3,
