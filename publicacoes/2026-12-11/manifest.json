@@ -2,10 +2,10 @@
   "data": "2026-12-11",
   "dia_semana": "sexta",
   "feriado": false,
-  "tema_semana": "Nova Lei do Frete, agenda da virada do Simples e da CBS e 13º salário",
+  "tema_semana": "Escala 5x2 nas transportadoras, documento do TAC no frete e regularização do RNTRC",
   "carrossel": {
     "tema_visual": "branco",
-    "titulo": "13º salário: a 2ª parcela vence em 18/12",
+    "titulo": "O que o TAC precisa regularizar para continuar trabalhando",
     "arquivos": [
       "carrossel/slide_01_2026-12-11.jpg",
       "carrossel/slide_02_2026-12-11.jpg",
@@ -14,7 +14,8 @@
       "carrossel/slide_05_2026-12-11.jpg",
       "carrossel/slide_06_2026-12-11.jpg",
       "carrossel/slide_07_2026-12-11.jpg",
-      "carrossel/slide_08_2026-12-11.jpg"
+      "carrossel/slide_08_2026-12-11.jpg",
+      "carrossel/slide_09_2026-12-11.jpg"
     ],
     "legenda": "carrossel/legenda_instagram.txt",
     "hora_alvo": "10:00",
@@ -42,7 +43,7 @@
       "arquivo": "stories/story_2026-12-11_tela2.jpg",
       "url": "https://raw.githubusercontent.com/lucasbeniciosouza-star/vexter-instagram/main/publicacoes/2026-12-11/stories/story_2026-12-11_tela2.jpg",
       "tipo": "tecnica",
-      "formato": "lista",
+      "formato": "texto",
       "acao": "auto",
       "lote": 1,
       "hora_alvo": "10:00",
