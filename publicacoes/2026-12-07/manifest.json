@@ -42,9 +42,11 @@
       "acao": "auto",
       "lote": 3,
       "hora_alvo": "19:00",
-      "status": "agendado",
+      "status": "publicado",
       "motivo_retencao": null,
-      "publicado_em": null
+      "publicado_em": "2026-12-07 19:13",
+      "media_id": "18102611810450437",
+      "revalidacao": "Sem mudança nos arts. 251 e 252 do Decreto 12.955/2026. Decreto 13.194, de 02/12/2026, não altera esses artigos (conferido no Planalto)."
     },
     {
       "tela": 4,
