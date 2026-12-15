@@ -1,11 +1,13 @@
-CT-e e NF-e têm regras novas em produção desde 14/12. Vale testar o emissor antes que uma rejeição trave a rotina.
+Pedágio sem nota é crédito perdido.
 
-O aviso oficial de 12/11 remarcou de 16/11 para 14/12 a entrada em produção de notas técnicas do CT-e e da NF-e. No CT-e, saem o CT-e Globalizado e as contingências EPEC e FS-DA, entra a contingência off-line e há evento para estornar crédito presumido. Na NF-e, há etapas também em 22/03 e 26/04/2027. Para o Simples Nacional, a obrigatoriedade segue cronograma próprio.
+Recibo, fatura da tag e comprovante de pagamento não substituem o documento fiscal. O pedágio é documentado pela NFS-e Via, e é a manifestação do adquirente que liga o CNPJ da sua empresa à nota, em até 30 dias da emissão.
 
-Na leitura da Vexter, o momento é conferir a versão do emissor, fazer emissão de teste e definir quem trata as rejeições.
+Na leitura da Vexter, o crédito se ganha no processo: tag, sistema e conferência mensal precisam conversar. Com vale-pedágio pago pelo contratante, confirme quem é o adquirente e quem fica com o crédito.
 
-Salve e envie ao fiscal e à operação. Para revisar o seu fluxo, envie EMISSOR no direct.
+Para revisar a sua rotina, envie PEDAGIO no direct.
 
-Fontes: Portal DF-e SVRS, aviso de 12/11/2026 e documentos do CT-e (02/12/2026) e da NF-e (NT 2025.002, 04 e 09/12/2026); Receita Federal, cronograma da reforma. Conteúdo informativo. Não substitui análise individual da sua empresa.
+Fontes: LC 214/2025, art. 47; Ato Conjunto RFB/CGIBS 12/2026, art. 124; Manual da NFS-e Via 1.02, gov.br/nfse.
 
-#CTe #NFe #DocumentosFiscais #TransporteELogistica #ContabilidadeConsultiva
+Conteúdo informativo. Não substitui análise individual da sua empresa.
+
+#Pedagio #NFSeVia #ReformaTributaria #TransporteELogistica

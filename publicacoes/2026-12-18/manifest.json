@@ -2,10 +2,10 @@
   "data": "2026-12-18",
   "dia_semana": "sexta",
   "feriado": false,
-  "tema_semana": "CT-e e NF-e em produção, CBS do diesel em 2027 e Funrural",
+  "tema_semana": "Créditos de 2027: Seguro de carga",
   "carrossel": {
-    "tema_visual": "branco",
-    "titulo": "Funrural sobe em março. Recolher na venda ou na folha?",
+    "tema_visual": "cinza",
+    "titulo": "Seguro de carga: quem é o segurado?",
     "arquivos": [
       "carrossel/slide_01_2026-12-18.jpg",
       "carrossel/slide_02_2026-12-18.jpg",
@@ -14,8 +14,7 @@
       "carrossel/slide_05_2026-12-18.jpg",
       "carrossel/slide_06_2026-12-18.jpg",
       "carrossel/slide_07_2026-12-18.jpg",
-      "carrossel/slide_08_2026-12-18.jpg",
-      "carrossel/slide_09_2026-12-18.jpg"
+      "carrossel/slide_08_2026-12-18.jpg"
     ],
     "legenda": "carrossel/legenda_instagram.txt",
     "hora_alvo": "10:00",
@@ -28,9 +27,7 @@
     {
       "tela": 1,
       "arquivo": "stories/story_2026-12-18_tela1.jpg",
-      "url": "https://raw.githubusercontent.com/lucasbeniciosouza-star/vexter-instagram/main/publicacoes/2026-12-18/stories/story_2026-12-18_tela1.jpg",
       "tipo": "tecnica",
-      "formato": "texto",
       "acao": "auto",
       "lote": 1,
       "hora_alvo": "10:00",
@@ -41,9 +38,7 @@
     {
       "tela": 2,
       "arquivo": "stories/story_2026-12-18_tela2.jpg",
-      "url": "https://raw.githubusercontent.com/lucasbeniciosouza-star/vexter-instagram/main/publicacoes/2026-12-18/stories/story_2026-12-18_tela2.jpg",
-      "tipo": "tecnica",
-      "formato": "lista",
+      "tipo": "dia_a_dia",
       "acao": "auto",
       "lote": 1,
       "hora_alvo": "10:00",
@@ -54,9 +49,7 @@
     {
       "tela": 3,
       "arquivo": "stories/story_2026-12-18_tela3.jpg",
-      "url": "https://raw.githubusercontent.com/lucasbeniciosouza-star/vexter-instagram/main/publicacoes/2026-12-18/stories/story_2026-12-18_tela3.jpg",
-      "tipo": "tecnica",
-      "formato": "dado",
+      "tipo": "dia_a_dia",
       "acao": "auto",
       "lote": 2,
       "hora_alvo": "12:30",
@@ -67,9 +60,7 @@
     {
       "tela": 4,
       "arquivo": "stories/story_2026-12-18_tela4.jpg",
-      "url": "https://raw.githubusercontent.com/lucasbeniciosouza-star/vexter-instagram/main/publicacoes/2026-12-18/stories/story_2026-12-18_tela4.jpg",
-      "tipo": "dia_a_dia",
-      "formato": "texto",
+      "tipo": "tecnica",
       "acao": "auto",
       "lote": 3,
       "hora_alvo": "19:00",
@@ -80,9 +71,7 @@
     {
       "tela": 5,
       "arquivo": "stories/story_2026-12-18_tela5.jpg",
-      "url": "https://raw.githubusercontent.com/lucasbeniciosouza-star/vexter-instagram/main/publicacoes/2026-12-18/stories/story_2026-12-18_tela5.jpg",
-      "tipo": "dia_a_dia",
-      "formato": "cta",
+      "tipo": "tecnica",
       "acao": "auto",
       "lote": 4,
       "hora_alvo": "20:00",
@@ -91,5 +80,14 @@
       "publicado_em": null
     }
   ],
-  "reels": null
+  "reels": {
+    "arquivo": "reels/reels_2026-12-18.mp4",
+    "capa": "reels/capa_2026-12-18.jpg",
+    "legenda": "reels/legenda_instagram.txt",
+    "hora_alvo": "12:30",
+    "status": "agendado",
+    "motivo_retencao": null,
+    "permalink": null,
+    "publicado_em": null
+  }
 }
