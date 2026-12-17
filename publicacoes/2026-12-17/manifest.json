@@ -75,8 +75,8 @@
       "acao": "auto",
       "lote": 4,
       "hora_alvo": "20:00",
-      "status": "agendado",
-      "motivo_retencao": null,
+      "status": "erro",
+      "motivo_retencao": "Windsor create_story falhou 2x (media nao encontrado, 20:01 e 20:02); consulta nao mostrou o Story no ar",
       "publicado_em": null
     }
   ],
