@@ -18,10 +18,10 @@
     ],
     "legenda": "carrossel/legenda_instagram.txt",
     "hora_alvo": "10:00",
-    "status": "agendado",
+    "status": "publicado",
     "motivo_retencao": null,
-    "permalink": null,
-    "publicado_em": null
+    "permalink": "https://www.instagram.com/p/DhDPn2oMTVo/",
+    "publicado_em": "2026-12-17 10:04"
   },
   "stories": [
     {
@@ -31,9 +31,9 @@
       "acao": "auto",
       "lote": 1,
       "hora_alvo": "10:00",
-      "status": "agendado",
+      "status": "publicado",
       "motivo_retencao": null,
-      "publicado_em": null
+      "publicado_em": "2026-12-17 10:06"
     },
     {
       "tela": 2,
@@ -42,9 +42,9 @@
       "acao": "auto",
       "lote": 1,
       "hora_alvo": "10:00",
-      "status": "agendado",
+      "status": "publicado",
       "motivo_retencao": null,
-      "publicado_em": null
+      "publicado_em": "2026-12-17 10:06"
     },
     {
       "tela": 3,
