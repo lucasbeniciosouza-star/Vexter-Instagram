@@ -14,9 +14,10 @@
       "acao": "auto",
       "lote": 1,
       "hora_alvo": "10:00",
-      "status": "retido",
-      "motivo_retencao": "Divulga o carrossel e o Reels do crédito presumido do TAC, retidos no portão de duplicidade (G4: TAC já em 3 publicações de feed nas últimas 8 semanas). Liberar só junto com a decisão do Lucas sobre o feed.",
-      "publicado_em": null
+      "status": "publicado",
+      "motivo_retencao": null,
+      "publicado_em": "2026-12-21T12:53:54-03:00",
+      "media_id": "18135521383769818"
     },
     {
       "tela": 2,
