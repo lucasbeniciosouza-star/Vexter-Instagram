@@ -2,41 +2,58 @@
   "data": "2026-12-24",
   "dia_semana": "quinta",
   "feriado": false,
-  "tema_semana": "Crédito presumido do TAC com percentuais de 2027 (Reels oficial do Lucas agendado; carrossel retido no portão G4), véspera de Natal",
-  "carrossel": null,
+  "tema_semana": "Créditos de 2027: Mapa de créditos de 2027",
+  "carrossel": {
+    "tema_visual": "preto",
+    "titulo": "Seu mapa de créditos de 2027",
+    "arquivos": [
+      "carrossel/slide_01_2026-12-24.jpg",
+      "carrossel/slide_02_2026-12-24.jpg",
+      "carrossel/slide_03_2026-12-24.jpg",
+      "carrossel/slide_04_2026-12-24.jpg",
+      "carrossel/slide_05_2026-12-24.jpg",
+      "carrossel/slide_06_2026-12-24.jpg",
+      "carrossel/slide_07_2026-12-24.jpg",
+      "carrossel/slide_08_2026-12-24.jpg"
+    ],
+    "legenda": "carrossel/legenda_instagram.txt",
+    "hora_alvo": "10:00",
+    "status": "agendado",
+    "motivo_retencao": null,
+    "permalink": null,
+    "publicado_em": null
+  },
   "stories": [
     {
       "tela": 1,
       "arquivo": "stories/story_2026-12-24_tela1.jpg",
-      "url": "https://raw.githubusercontent.com/lucasbeniciosouza-star/vexter-instagram/main/publicacoes/2026-12-24/stories/story_2026-12-24_tela1.jpg",
       "tipo": "tecnica",
-      "formato": "texto",
       "acao": "auto",
       "lote": 1,
       "hora_alvo": "10:00",
-      "status": "retido",
-      "motivo_retencao": "Divulga o carrossel e o Reels do crédito presumido do TAC, retidos no portão de duplicidade (G4: TAC já em 3 publicações de feed nas últimas 8 semanas). Liberar só junto com a decisão do Lucas sobre o feed.",
-      "publicado_em": null
+      "status": "agendado",
+      "motivo_retencao": null,
+      "publicado_em": null,
+      "url": "https://raw.githubusercontent.com/lucasbeniciosouza-star/vexter-instagram/main/publicacoes/2026-12-24/stories/story_2026-12-24_tela1.jpg"
     },
     {
       "tela": 2,
       "arquivo": "stories/story_2026-12-24_tela2.jpg",
-      "url": "https://raw.githubusercontent.com/lucasbeniciosouza-star/vexter-instagram/main/publicacoes/2026-12-24/stories/story_2026-12-24_tela2.jpg",
       "tipo": "tecnica",
-      "formato": "dado",
       "acao": "auto",
       "lote": 1,
       "hora_alvo": "10:00",
-      "status": "retido",
-      "motivo_retencao": "Divulga o carrossel e o Reels do crédito presumido do TAC, retidos no portão de duplicidade (G4: TAC já em 3 publicações de feed nas últimas 8 semanas). Liberar só junto com a decisão do Lucas sobre o feed.",
-      "publicado_em": null
+      "status": "agendado",
+      "motivo_retencao": null,
+      "publicado_em": null,
+      "url": "https://raw.githubusercontent.com/lucasbeniciosouza-star/vexter-instagram/main/publicacoes/2026-12-24/stories/story_2026-12-24_tela2.jpg"
     },
     {
       "tela": 3,
       "arquivo": "stories/story_2026-12-24_tela3.jpg",
       "url": "https://raw.githubusercontent.com/lucasbeniciosouza-star/vexter-instagram/main/publicacoes/2026-12-24/stories/story_2026-12-24_tela3.jpg",
       "tipo": "dia_a_dia",
-      "formato": "pergunta",
+      "formato": "texto",
       "acao": "auto",
       "lote": 2,
       "hora_alvo": "12:30",
@@ -47,15 +64,14 @@
     {
       "tela": 4,
       "arquivo": "stories/story_2026-12-24_tela4.jpg",
-      "url": "https://raw.githubusercontent.com/lucasbeniciosouza-star/vexter-instagram/main/publicacoes/2026-12-24/stories/story_2026-12-24_tela4.jpg",
       "tipo": "dia_a_dia",
-      "formato": "texto",
       "acao": "auto",
       "lote": 3,
       "hora_alvo": "19:00",
       "status": "agendado",
       "motivo_retencao": null,
-      "publicado_em": null
+      "publicado_em": null,
+      "url": "https://raw.githubusercontent.com/lucasbeniciosouza-star/vexter-instagram/main/publicacoes/2026-12-24/stories/story_2026-12-24_tela4.jpg"
     },
     {
       "tela": 5,
@@ -73,7 +89,6 @@
   ],
   "reels": {
     "arquivo": "reels/reels_2026-12-24.mp4",
-    "url": "https://raw.githubusercontent.com/lucasbeniciosouza-star/vexter-instagram/main/publicacoes/2026-12-24/reels/reels_2026-12-24.mp4",
     "capa": "reels/capa_2026-12-24.jpg",
     "legenda": "reels/legenda_instagram.txt",
     "hora_alvo": "19:00",
