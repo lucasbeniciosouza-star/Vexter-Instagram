@@ -2,7 +2,7 @@
   "data": "2026-12-24",
   "dia_semana": "quinta",
   "feriado": false,
-  "tema_semana": "Crédito presumido do TAC com percentuais de 2027 (feed e Reels retidos no portão G4), véspera de Natal",
+  "tema_semana": "Crédito presumido do TAC com percentuais de 2027 (Reels oficial do Lucas agendado; carrossel retido no portão G4), véspera de Natal",
   "carrossel": null,
   "stories": [
     {
@@ -71,5 +71,15 @@
       "publicado_em": null
     }
   ],
-  "reels": null
+  "reels": {
+    "arquivo": "reels/reels_2026-12-24.mp4",
+    "url": "https://raw.githubusercontent.com/lucasbeniciosouza-star/vexter-instagram/main/publicacoes/2026-12-24/reels/reels_2026-12-24.mp4",
+    "capa": "reels/capa_2026-12-24.jpg",
+    "legenda": "reels/legenda_instagram.txt",
+    "hora_alvo": "19:00",
+    "status": "agendado",
+    "motivo_retencao": null,
+    "permalink": null,
+    "publicado_em": null
+  }
 }
