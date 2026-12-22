@@ -20,7 +20,7 @@
     "hora_alvo": "10:00",
     "status": "publicado",
     "motivo_retencao": null,
-    "permalink": null,
+    "permalink": "https://www.instagram.com/p/DhQHOEkObW7/",
     "publicado_em": "10:03"
   },
   "stories": [
@@ -53,9 +53,9 @@
       "acao": "auto",
       "lote": 3,
       "hora_alvo": "19:00",
-      "status": "agendado",
+      "status": "publicado",
       "motivo_retencao": null,
-      "publicado_em": null
+      "publicado_em": "19:13"
     },
     {
       "tela": 4,
@@ -74,9 +74,9 @@
     "capa": "reels/capa_2026-12-22.jpg",
     "legenda": "reels/legenda_instagram.txt",
     "hora_alvo": "19:00",
-    "status": "agendado",
+    "status": "publicado",
     "motivo_retencao": null,
-    "permalink": null,
-    "publicado_em": null
+    "permalink": "https://www.instagram.com/reel/DhRGJjPhVm8/",
+    "publicado_em": "19:12"
   }
 }
