@@ -53,9 +53,9 @@
       "acao": "auto",
       "lote": 3,
       "hora_alvo": "19:00",
-      "status": "agendado",
+      "status": "publicado",
       "motivo_retencao": null,
-      "publicado_em": null
+      "publicado_em": "19:05"
     }
   ],
   "reels": {
@@ -63,9 +63,9 @@
     "capa": "reels/capa_2026-12-23.jpg",
     "legenda": "reels/legenda_instagram.txt",
     "hora_alvo": "19:00",
-    "status": "agendado",
+    "status": "publicado",
     "motivo_retencao": null,
-    "permalink": null,
-    "publicado_em": null
+    "permalink": "https://www.instagram.com/reel/DhTqB60oIW0/",
+    "publicado_em": "19:03"
   }
 }
