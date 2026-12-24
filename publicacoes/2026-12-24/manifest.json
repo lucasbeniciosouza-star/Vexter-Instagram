@@ -73,9 +73,9 @@
       "acao": "auto",
       "lote": 3,
       "hora_alvo": "19:00",
-      "status": "agendado",
+      "status": "publicado",
       "motivo_retencao": null,
-      "publicado_em": null
+      "publicado_em": "19:02"
     },
     {
       "tela": 5,
@@ -97,8 +97,8 @@
     "capa": "reels/capa_2026-12-24.jpg",
     "legenda": "reels/legenda_instagram.txt",
     "hora_alvo": "19:00",
-    "status": "agendado",
-    "motivo_retencao": null,
+    "status": "erro",
+    "motivo_retencao": "duração do vídeo 47,6 s, fora do padrão de 29 a 45 s (C2); não publicado",
     "permalink": null,
     "publicado_em": null
   }
