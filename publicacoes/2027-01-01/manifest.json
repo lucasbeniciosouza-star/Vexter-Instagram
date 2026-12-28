@@ -13,7 +13,7 @@
       "formato": "texto",
       "acao": "auto",
       "lote": 1,
-      "hora_alvo": "10:00",
+      "hora_alvo": "17:30",
       "status": "agendado",
       "motivo_retencao": null,
       "publicado_em": null
@@ -26,7 +26,7 @@
       "formato": "lista",
       "acao": "auto",
       "lote": 2,
-      "hora_alvo": "12:30",
+      "hora_alvo": "19:00",
       "status": "agendado",
       "motivo_retencao": null,
       "publicado_em": null
@@ -39,7 +39,7 @@
       "formato": "cta",
       "acao": "auto",
       "lote": 3,
-      "hora_alvo": "19:00",
+      "hora_alvo": "20:30",
       "status": "agendado",
       "motivo_retencao": null,
       "publicado_em": null

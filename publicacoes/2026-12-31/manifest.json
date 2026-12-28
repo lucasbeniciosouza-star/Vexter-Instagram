@@ -18,7 +18,7 @@
       "carrossel/slide_09_2026-12-31.jpg"
     ],
     "legenda": "carrossel/legenda_instagram.txt",
-    "hora_alvo": "10:00",
+    "hora_alvo": "17:30",
     "status": "agendado",
     "motivo_retencao": null,
     "permalink": null,
@@ -33,7 +33,7 @@
       "formato": "dado",
       "acao": "auto",
       "lote": 1,
-      "hora_alvo": "10:00",
+      "hora_alvo": "17:30",
       "status": "agendado",
       "motivo_retencao": null,
       "publicado_em": null
@@ -45,8 +45,8 @@
       "tipo": "tecnica",
       "formato": "texto",
       "acao": "auto",
-      "lote": 2,
-      "hora_alvo": "12:30",
+      "lote": 1,
+      "hora_alvo": "17:30",
       "status": "agendado",
       "motivo_retencao": null,
       "publicado_em": null
@@ -58,7 +58,7 @@
       "tipo": "dia_a_dia",
       "formato": "pergunta",
       "acao": "auto",
-      "lote": 3,
+      "lote": 2,
       "hora_alvo": "19:00",
       "status": "agendado",
       "motivo_retencao": null,
@@ -71,8 +71,8 @@
       "tipo": "tecnica",
       "formato": "cta",
       "acao": "auto",
-      "lote": 4,
-      "hora_alvo": "20:00",
+      "lote": 3,
+      "hora_alvo": "20:30",
       "status": "agendado",
       "motivo_retencao": null,
       "publicado_em": null
