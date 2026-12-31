@@ -73,9 +73,9 @@
       "acao": "auto",
       "lote": 4,
       "hora_alvo": "20:30",
-      "status": "agendado",
+      "status": "publicado",
       "motivo_retencao": null,
-      "publicado_em": null
+      "publicado_em": "2026-12-31T20:33:00-03:00"
     }
   ],
   "reels": null
