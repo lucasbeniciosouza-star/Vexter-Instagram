@@ -14,9 +14,9 @@
       "acao": "auto",
       "lote": 1,
       "hora_alvo": "12:00",
-      "status": "agendado",
+      "status": "publicado",
       "motivo_retencao": null,
-      "publicado_em": null
+      "publicado_em": "2027-01-01T12:02:00-03:00"
     },
     {
       "tela": 2,
